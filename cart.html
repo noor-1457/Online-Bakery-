@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>The Bakery</title>
+  </head>
+
+  <!--Navbar-->
+  <nav>
+    <div class="nav-container">
+      <img
+        src="./assets/pngwing.com (6).png"
+        alt="Logo"
+        width="90"
+        height="70"
+      />
+
+      <!-- Hamburger -->
+      <button class="menu-btn" id="menu-btn">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="reviews.html">Review</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li>
+          <button class="butn" onclick="window.location.href='products.html'">
+            Order Now
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <body>
+    <div class="cart-items">
+      <h1>Cart Items</h1>
+      <div class="card-box">
+        <div class="img">
+          <img src="./assets/bread.jpeg" alt="" width="150" height="150" />
+        </div>
+        <div class="details">
+          <span class="card-title">Brown Bread</span>
+          <span class="card-text">120 rs</span
+          ><span class="items">No. of items: 1</span>
+        </div>
+        <button class="close-btn">&#10005;</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+  <!--Footer-->
+  <footer>
+    <div class="footer-container">
+      <!-- Left Menu -->
+      <ul class="ul-1">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+
+      <!-- Logo -->
+      <div class="logo">
+        <img src="./assets/pngwing.com (6).png" alt="Bakery Logo" />
+      </div>
+
+      <!-- Right Menu -->
+      <ul class="ul-2">
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Food for thought</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Local Delivery Info</a></li>
+      </ul>
+    </div>
+
+    <!-- Bottom Text -->
+    <p class="footer-bottom">© 2025 Your Bakery Name. All rights reserved.</p>
+  </footer>
+</html>
